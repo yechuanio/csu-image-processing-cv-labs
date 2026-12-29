@@ -1,0 +1,9 @@
+{
+  "width": 981,
+  "height": 678,
+  "n_frames": 51,
+  "fps": 30.0,
+  "duration_s": 1.7,
+  "codec": "MJPEG",
+  "pixel_format": "yuvj420p"
+}
