@@ -1,6 +1,6 @@
-# 中南大学机器视觉课程实验
+# 中南大学图像处理和计算机视觉课程实验
 
-本仓库收录「机器视觉 / 图像处理」课程的两份实验作业，包含实验报告（DOCX/PDF）、可复现代码、逐帧/逐项结果数据、报告插图、结果视频以及课程提供的原始输入资料。
+本仓库收录「图像处理和计算机视觉」课程的两份实验作业，包含实验报告（DOCX/PDF）、可复现代码、逐帧/逐项结果数据、报告插图、结果视频以及课程提供的原始输入资料。
 
 - 专业：人工智能
 - 班级：智能2402
@@ -11,8 +11,8 @@
 
 | 实验 | 内容 | 报告 | 代码与结果压缩包 |
 |---|---|---|---|
-| 实验一 · 运动估计 | 手部运动的光流估计：稠密 Lucas–Kanade、Horn–Schunck、Farneback 对比，参数扫描、前后向一致性检验与稀疏 LK 验证 | [PDF](lab1_motion_estimation/report/机器视觉课程实验报告2_手部运动光流估计.pdf) / [DOCX](lab1_motion_estimation/report/机器视觉课程实验报告2_手部运动光流估计.docx) | [ZIP](lab1_motion_estimation/package/手部运动光流估计_代码与结果.zip) |
-| 实验二 · 目标检测 | 基于 `lowerFAR.xml` 的 HOG 级联骑行者检测；纯 Python/NumPy 复现 HOG 积分方向直方图与 5 级级联推理，并加入 ROI 候选、RANSAC 运动轨迹筛选与分段插值后处理 | [PDF](lab2_object_detection/report/机器视觉课程实验报告1_目标检测.pdf) / [DOCX](lab2_object_detection/report/机器视觉课程实验报告1_目标检测.docx) | [ZIP](lab2_object_detection/package/目标检测实验_代码与结果.zip) |
+| 实验一 · 运动估计 | 手部运动的光流估计：稠密 Lucas–Kanade、Horn–Schunck、Farneback 对比，参数扫描、前后向一致性检验与稀疏 LK 验证 | [PDF](lab1_motion_estimation/report/图像处理和计算机视觉课程实验报告2_手部运动光流估计.pdf) / [DOCX](lab1_motion_estimation/report/图像处理和计算机视觉课程实验报告2_手部运动光流估计.docx) | [ZIP](lab1_motion_estimation/package/手部运动光流估计_代码与结果.zip) |
+| 实验二 · 目标检测 | 基于 `lowerFAR.xml` 的 HOG 级联骑行者检测；纯 Python/NumPy 复现 HOG 积分方向直方图与 5 级级联推理，并加入 ROI 候选、RANSAC 运动轨迹筛选与分段插值后处理 | [PDF](lab2_object_detection/report/图像处理和计算机视觉课程实验报告1_目标检测.pdf) / [DOCX](lab2_object_detection/report/图像处理和计算机视觉课程实验报告1_目标检测.docx) | [ZIP](lab2_object_detection/package/目标检测实验_代码与结果.zip) |
 
 ## 实验一：手部运动光流估计
 
@@ -25,7 +25,7 @@
   - `opticalFlow/`：课程原始 MATLAB 脚本 `opticalFlowHand.m` 与输入视频 `thumb.avi`。
   - `report/`：最终实验报告 DOCX 与导出的 PDF。
   - `package/`：原始提交的代码与结果压缩包（保留未改动）。
-  - `template/`：课程空白报告模板。
+  - `template/`：课程原始空白报告模板（保留老师原文件名）。
 
 复现命令（仓库内的 `code/run_experiment.py` 已把视频路径改为相对路径；原始 ZIP 中的脚本仍保留提交时的路径）：
 
@@ -85,5 +85,5 @@ python code/make_figures.py
     ├── bikeDetection/           # 模型、MATLAB 工程与输入视频压缩副本
     ├── report/                  # 报告 DOCX + PDF
     ├── package/                 # 原始代码与结果 ZIP
-    └── template/                # 课程空白报告模板
+    └── template/                # 课程原始空白报告模板
 ```
