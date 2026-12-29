@@ -1,6 +1,6 @@
-# 目标检测实验：代码与结果说明
+# 实验一：HOG 级联目标检测：代码与结果说明
 
-本目录对应实验报告《图像处理和计算机视觉课程实验报告1_目标检测.docx》。实验在 `intersection.avi`（1600×900，15 帧/秒，143 帧）上验证 HOG 级联目标检测器，并针对固定机位单骑行者场景加入 RANSAC 轨迹筛选与分段插值后处理。
+本目录对应实验一、实验报告《图像处理和计算机视觉课程实验报告1_目标检测.docx》。实验在 `intersection.avi`（1600×900，15 帧/秒，143 帧）上验证 HOG 级联目标检测器，并针对固定机位单骑行者场景加入 RANSAC 轨迹筛选与分段插值后处理。
 
 ## 目录结构
 
@@ -17,7 +17,7 @@
 
 ## 复现方法
 
-1. 环境：Python 3.10+，安装 `numpy`、`scipy`、`matplotlib`、`Pillow` 与 `opencv-contrib-python-headless==4.10.0.84`；生成视频需安装 FFmpeg 并加入 PATH。Windows 下中文字体使用系统自带微软雅黑。
+1. 环境：Python 3.10+，安装 `numpy`、`scipy`、`matplotlib`、`Pillow` 与 `opencv-contrib-python-headless==4.10.0.84`（与实验二光流估计使用的 OpenCV 5.1 环境相互独立）；生成视频需安装 FFmpeg 并加入 PATH。Windows 下中文字体使用系统自带微软雅黑。
 2. 原始课程视频 `intersection.avi` 约 589 MiB，未放入压缩包；本仓库在 `bikeDetection/intersection.avi` 提供了由原始视频转码得到的 H.264 压缩副本（1600×900、15 帧/秒、143 帧，约 23 MiB），可直接用于运行本目录脚本。报告与 `results/` 的指标基于原始 rawvideo 计算，压缩副本重新检测可能有细微差异。
 3. 依次运行（在解压后的根目录执行）：
 

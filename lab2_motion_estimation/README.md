@@ -1,6 +1,6 @@
-# 实验一：手部运动的光流估计
+# 实验二：手部运动的光流估计
 
-本目录对应实验报告《图像处理和计算机视觉课程实验报告2_手部运动光流估计》。
+本目录对应实验二、实验报告《图像处理和计算机视觉课程实验报告2_手部运动光流估计》。
 
 ## 内容
 
@@ -12,7 +12,7 @@
 - `results/figures/`：报告插图 `fig01`～`fig08`。
 - `report/`：最终实验报告（DOCX 与 PDF）。
 - `package/`：原始提交的《手部运动光流估计_代码与结果.zip》。
-- `template/`：课程原始空白报告模板（保留老师原文件名）。
+- `template/`：课程原始空白报告模板（保留老师原文件名，旧课程名仅作存档）。
 
 ## 复现
 
@@ -20,6 +20,6 @@
 python code/run_experiment.py
 ```
 
-环境：Python 3.10+，`numpy`、`opencv-python`、`pandas`、`matplotlib`。
+环境：Python 3.13，OpenCV 5.1（headless），`numpy`、`pandas`、`matplotlib`；与实验一（目标检测，OpenCV 4.10.0.84）的环境相互独立。
 
 说明：仓库内 `code/run_experiment.py` 的输入视频路径已改为相对本目录的 `opticalFlow/thumb.avi`，便于直接复现；`package/` 中的原始 ZIP 保持提交时内容不变。
