@@ -14,7 +14,7 @@
 | 实验一 · 目标检测 | 基于 `lowerFAR.xml` 的 HOG 级联骑行者检测；纯 Python/NumPy 复现 HOG 积分方向直方图与 5 级级联推理，并加入 ROI 候选、RANSAC 运动轨迹筛选与分段插值后处理 | [PDF](lab1_object_detection/report/图像处理和计算机视觉课程实验报告1_目标检测.pdf) / [DOCX](lab1_object_detection/report/图像处理和计算机视觉课程实验报告1_目标检测.docx) | [ZIP](lab1_object_detection/package/目标检测实验_代码与结果.zip) |
 | 实验二 · 运动估计 | 手部运动的光流估计：稠密 Lucas–Kanade、Horn–Schunck、Farneback 对比，参数扫描、前后向一致性检验与稀疏 LK 验证 | [PDF](lab2_motion_estimation/report/图像处理和计算机视觉课程实验报告2_手部运动光流估计.pdf) / [DOCX](lab2_motion_estimation/report/图像处理和计算机视觉课程实验报告2_手部运动光流估计.docx) | [ZIP](lab2_motion_estimation/package/手部运动光流估计_代码与结果.zip) |
 
-> 报告版式：两份最终报告均为 **A4 纵向单栏**（报告1 共 12 页，报告2 共 19 页），保留老师模板封面、评阅/成绩框、个人信息表与章节结构；早先的 A3 双栏版保存在 Git 历史（commit `8de8faa`）中，当前 `report/` 目录下均为 A4 版。
+> 报告版式：两份最终报告均为 **A4 纵向单栏**（报告1 共 12 页，报告2 共 18 页），保留老师模板封面、评阅/成绩框、个人信息表与章节结构，并已用微软 Word 2024 实开核对，Word 与 PDF 版式一致；早先的 A3 双栏版保存在 Git 历史（commit `8de8faa`）中，当前 `report/` 目录下均为 A4 版。
 
 > 编号对应：实验一 = 报告1 = 目标检测；实验二 = 报告2 = 手部运动光流估计。两个实验使用相互独立的环境：实验一（目标检测）使用 `opencv-contrib-python-headless==4.10.0.84`，实验二（光流估计）使用 OpenCV 5.1（headless）；报告中的环境描述分别对应各自实验，复现时请分开建环境。
 
