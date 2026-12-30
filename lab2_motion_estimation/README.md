@@ -10,7 +10,7 @@
 - `opticalFlow/opticalFlowHand.m`：课程提供的原始 MATLAB 光流脚本。
 - `results/data/`：方法对比、LK/HS/Farneback 参数扫描、前后向一致性、稀疏轨迹统计和视频信息等 CSV/JSON 结果。
 - `results/figures/`：报告插图 `fig01`～`fig08`。
-- `report/`：最终实验报告（DOCX 与 PDF）。
+- `report/`：最终实验报告（A4 纵向单栏，DOCX 与 PDF）。
 - `package/`：原始提交的《手部运动光流估计_代码与结果.zip》。
 - `template/`：课程原始空白报告模板（保留老师原文件名，旧课程名仅作存档）。
 
