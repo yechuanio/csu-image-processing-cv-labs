@@ -12,10 +12,10 @@
 
 | 实验 | 内容 | 报告 | 代码与结果压缩包 |
 |---|---|---|---|
-| 实验一 · 目标检测 | 基于 `lowerFAR.xml` 的 HOG 级联骑行者检测；纯 Python/NumPy 复现 HOG 积分方向直方图与 5 级级联推理，并加入 ROI 候选、RANSAC 运动轨迹筛选与分段插值后处理 | [PDF](lab1_object_detection/report/智能2402李奕初8207241825.pdf) / [DOCX](lab1_object_detection/report/智能2402李奕初8207241825.docx) | [ZIP](lab1_object_detection/package/智能2402李奕初8207241825.zip) |
-| 实验二 · 运动估计 | 手部运动的光流估计：稠密 Lucas–Kanade、Horn–Schunck、Farneback 对比，参数扫描、前后向一致性检验与稀疏 LK 验证 | [PDF](lab2_motion_estimation/report/智能2402李奕初8207241825.pdf) / [DOCX](lab2_motion_estimation/report/智能2402李奕初8207241825.docx) | [ZIP](lab2_motion_estimation/package/智能2402李奕初8207241825.zip) |
+| 实验一 · 目标检测 | 基于 `lowerFAR.xml` 的 HOG 级联骑行者检测；纯 Python/NumPy 复现 HOG 积分方向直方图与 5 级级联推理，并加入 ROI 候选、RANSAC 运动轨迹筛选与分段插值后处理 | [PDF](lab1_object_detection/report/图像处理和计算机视觉作业_智能2402李奕初8207241825.pdf) / [DOCX](lab1_object_detection/report/图像处理和计算机视觉作业_智能2402李奕初8207241825.docx) | [ZIP](lab1_object_detection/package/图像处理和计算机视觉作业_智能2402李奕初8207241825.zip) |
+| 实验二 · 运动估计 | 手部运动的光流估计：稠密 Lucas–Kanade、Horn–Schunck、Farneback 对比，参数扫描、前后向一致性检验与稀疏 LK 验证 | [PDF](lab2_motion_estimation/report/图像处理和计算机视觉作业_智能2402李奕初8207241825.pdf) / [DOCX](lab2_motion_estimation/report/图像处理和计算机视觉作业_智能2402李奕初8207241825.docx) | [ZIP](lab2_motion_estimation/package/图像处理和计算机视觉作业_智能2402李奕初8207241825.zip) |
 
-> 整体提交包：[智能2402李奕初8207241825.zip](智能2402李奕初8207241825.zip)（内含两个实验文件夹及全部六项最终文件）。
+> 整体提交包：[图像处理和计算机视觉作业_智能2402李奕初8207241825.zip](图像处理和计算机视觉作业_智能2402李奕初8207241825.zip)（内含两个实验文件夹及全部六项最终文件）。
 >
 > 报告版式：两份最终报告均为 **A4 纵向单栏**（报告1 共 12 页，报告2 共 18 页），保留老师模板封面、评阅/成绩框、个人信息表与章节结构，并已用微软 Word 2024 实开核对，Word 与 PDF 版式一致；早先的 A3 双栏版保存在 Git 历史（commit `8de8faa`）中，当前 `report/` 目录下均为 A4 版。
 
@@ -73,7 +73,7 @@ python code/run_experiment.py
 - 原始课程视频为 rawvideo（1600×900，15 帧/秒，143 帧，约 589 MiB），超过 GitHub 普通 Git 单文件 100 MiB 限制，无法直接纳入仓库。仓库中的 `lab1_object_detection/bikeDetection/intersection.avi` 是由原始视频转码得到的 H.264 压缩副本（CRF 12，保持 1600×900、15 帧/秒、143 帧，约 23 MiB），便于查看与复现实验流程。
 - 报告中的定量指标与 `results/data/` 中的结果均由课程提供的原始 rawvideo 计算得到；由于 H.264 压缩，直接在压缩副本上重新运行检测得到的逐帧候选框可能与原始结果存在细微差异，但不影响对已保存结果和代码的查阅。
 - 桌面原始压缩包 `目标检测实验作业.rar`、`运动估计实验作业.rar` 为课程资料的重复打包，未纳入仓库；原始模型、MATLAB 脚本、输入视频的可分发副本和空白模板已分别放入对应实验目录。
-- 两个 `package/` 目录保留提交时的「代码与结果」ZIP；目标检测 ZIP 内的 README 已同步为《智能2402李奕初8207241825.docx》，代码与结果数据未改动。
+- 两个 `package/` 目录保留提交时的「代码与结果」ZIP；目标检测 ZIP 内的 README 已同步为《图像处理和计算机视觉作业_智能2402李奕初8207241825.docx》，代码与结果数据未改动。
 
 ## 仓库结构
 
